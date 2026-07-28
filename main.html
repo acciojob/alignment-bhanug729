@@ -12,102 +12,71 @@
 <body>
 	<!-- the entire body must be written by student -->
     <script type="text/javascript" src="./script.js"></script>
-	
+
     <h1>HTML Assignment #3</h1>
 
-    <!-- ==================== TABLE 1 ==================== -->
+    <!-- Table 1 -->
     <table id="table-1" class="middle">
-        <!-- Row 1 with IDs t11, t12, t13 -->
         <tr>
-            <td id="t11">Cell 1-1</td>
-            <td id="t12">Cell 1-2</td>
-            <td id="t13" class="right">Cell 1-3</td>
+            <td id="t11">left</td>
+            <td id="t12" class="center">center</td>
+            <td id="t13" class="right">right</td>
         </tr>
-        <!-- Row 2 with middle row class requirements -->
         <tr>
-            <td class="center">Cell 2-1</td>
-            <td class="center">Cell 2-2</td>
-            <td class="center right">Cell 2-3</td>
+            <td>left</td>
+            <td class="center">center</td>
+            <td class="right">right</td>
         </tr>
-        <!-- Row 3 -->
         <tr>
-            <td>Cell 3-1</td>
-            <td>Cell 3-2</td>
-            <td class="right">Cell 3-3</td>
+            <td>left</td>
+            <td class="center">center</td>
+            <td class="right">right</td>
         </tr>
     </table>
 
-    <!-- ==================== TABLE 2 ==================== -->
+    <!-- Table 2 -->
     <table id="table-2" class="middle">
-        <!-- Row 1: Merged across 6 columns -->
         <tr>
-            <td id="t21" colspan="6">Merged Header Row (Colspan 6)</td>
+            <td id="t21" colspan="6"></td>
         </tr>
-        <!-- Row 2 -->
         <tr>
-            <td>Cell 2-1</td>
-            <td>Cell 2-2</td>
-            <td>Cell 2-3</td>
-            <td>Cell 2-4</td>
-            <td>Cell 2-5</td>
-            <td>Cell 2-6</td>
+            <td rowspan="3" colspan="2"></td>
+            <td></td>
+            <td colspan="2"></td>
+            <td></td>
         </tr>
-        <!-- Row 3 -->
         <tr>
-            <td>Cell 3-1</td>
-            <td>Cell 3-2</td>
-            <td>Cell 3-3</td>
-            <td>Cell 3-4</td>
-            <td>Cell 3-5</td>
-            <td>Cell 3-6</td>
+            <td></td>
+            <td colspan="2"></td>
+            <td></td>
         </tr>
-        <!-- Row 4 -->
         <tr>
-            <td>Cell 4-1</td>
-            <td>Cell 4-2</td>
-            <td>Cell 4-3</td>
-            <td>Cell 4-4</td>
-            <td>Cell 4-5</td>
-            <td>Cell 4-6</td>
+            <td></td>
+            <td colspan="2"></td>
+            <td></td>
         </tr>
-        <!-- Row 5 -->
         <tr>
-            <td>Cell 5-1</td>
-            <td>Cell 5-2</td>
-            <td>Cell 5-3</td>
-            <td>Cell 5-4</td>
-            <td>Cell 5-5</td>
-            <td>Cell 5-6</td>
+            <td colspan="6"></td>
         </tr>
-        <!-- Row 6 -->
         <tr>
-            <td>Cell 6-1</td>
-            <td>Cell 6-2</td>
-            <td>Cell 6-3</td>
-            <td>Cell 6-4</td>
-            <td>Cell 6-5</td>
-            <td>Cell 6-6</td>
+            <td colspan="6"></td>
         </tr>
     </table>
-    <!-- ==================== TABLE 1 ==================== -->
-    <table id="table-1" class="middle">
-        <!-- Row 1 with IDs t11, t12, t13 -->
-        <tr>
-            <td id="t11">Cell 1-1</td>
-            <td id="t12" class="center">Cell 1-2</td> <!-- Added class="center" to pass the test -->
-            <td id="t13" class="right">Cell 1-3</td>
+
+    <!-- Table 3 -->
+    <table id="table-3" class="middle">
+        <tr class="green">
+            <td colspan="3"></td>
         </tr>
-        <!-- Row 2 with middle row class requirements -->
         <tr>
-            <td class="center">Cell 2-1</td>
-            <td class="center">Cell 2-2</td>
-            <td class="center right">Cell 2-3</td>
+            <td></td>
+            <td id="t-image">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlVeHa0mQGppLB2rwCR9VPVykbmwjwPQN0XHxW7Ch7ZA&s=10" alt="Michael Jordan Dunking">
+            </td>
+            <td></td>
         </tr>
-        <!-- Row 3 -->
-        <tr>
-            <td>Cell 3-1</td>
-            <td>Cell 3-2</td>
-            <td class="right">Cell 3-3</td>
+        <tr class="blue">
+            <td colspan="3"></td>
         </tr>
     </table>
 </body>
